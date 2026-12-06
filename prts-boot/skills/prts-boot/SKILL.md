@@ -41,4 +41,4 @@ description: 播放或配置 ZCode 版 PRTS 启动动画（明日方舟罗德岛
 
 - 数据与日志在 `~/.zcode/prts-boot/`（config.json / autostart.log / runtime-status.json）
 - Electron 运行时优先复用狐娘挂件（`~/.zcode/whale/desktop-runtime`）的已装运行时；缺失时后台经 npmmirror 静默安装，下个会话生效
-- 非官方明日方舟同人致敬作品，素材全部原创，仅供本机学习自用
+- 非官方明日方舟同人致敬作品，素材全部原创；《明日方舟》相关名称与设定的权利归鹰角网络 / Hypergryph 所有
